@@ -1,0 +1,63 @@
+
+
+/* Основной контент */
+main {
+    padding: 40px 20px;
+}
+h2, h3 {
+    color: #007bff;
+    margin-bottom: 15px;
+}
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Стили для разделов */
+.about-section, .mission, .values, .courses, .teachers, .why-us, .join-us {
+    margin-bottom: 30px;
+}
+ul {
+    list-style-type: none;
+}
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Футер */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+footer p {
+    margin-bottom: 10px;
+}
+.autor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.image-container {
+    margin-left: 20px;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+.image-container img {
+    width: 200px;
+    height: 200px;
+    display: flex;
+}
