@@ -1,0 +1,9 @@
+app:
+  env: dev
+  php_log: phplog.txt
+  app_log: applog.txt
+
+db:
+  dsn: pgsql:host=localhost;port=5432;dbname=reshali
+  user: postgres
+  password: *

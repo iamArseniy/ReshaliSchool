@@ -1,0 +1,52 @@
+{% extends layout.html %}
+
+{% block title %}Страница создания вопроса{% endblock %}
+{% block style %}
+<link rel="stylesheet" href="/css/createquestion.css">
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+    <div class="form-container">
+        <form action="/createQuestion" method="POST">
+            <h2>Создание вопроса</h2>
+
+            <label for="question">Вопрос:</label>
+            <input type="text" id="question" name="question" required>
+
+            <label for="solution">Решение:</label>
+            <input type="text" id="solution" name="solution">
+
+            <label for="answer">Ответ:</label>
+            <input type="text" id="answer" name="answer" required>
+
+            <button type="submit">Добавить вопрос</button>
+        </form>
+    </div>
+
+    <div class="questions-container">
+        {% if message %}
+        <div class="message">{{ message }}</div>
+        {% endif %}
+
+        <h3 class="questions-title">Список вопросов</h3>
+
+        <div class="questions-grid">
+            {% if questions %}
+            {% for question in questions %}
+            <div class="question-item">
+                <h4>{{ question->getQuestion() }}</h4>
+                {% if question->getSolution() %}
+                <p><strong>Решение:</strong> {{ question->getSolution() }}</p>
+                {% endif %}
+                <p><strong>Ответ:</strong> {{ question->getAnswer() }}</p>
+            </div>
+            {% endfor %}
+            {% else %}
+            <p class="empty-message">Нет созданных вопросов</p>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

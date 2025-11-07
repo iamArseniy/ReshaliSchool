@@ -1,0 +1,15 @@
+{% extends layout.html %}
+{% block title %} Аккаунт {% endblock %}
+{% block style %}
+<link rel="stylesheet" href="/css/clientpage.css">
+{% endblock %}
+{% block content %}
+<h2>Добрый день, {{ client->getFirstName() .' '. client->getSecondName() }}!</h2>
+<table>
+  <tr>
+    <td>email:</td>
+    <td>{{ client->getEmail()}}</td>
+  </tr>
+</table>
+
+{% endblock %}

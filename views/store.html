@@ -1,0 +1,64 @@
+{% extends 'layout.html' %}
+
+{% block title %}Магазин курсов{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="/css/store.css">
+{% endblock %}
+
+{% block content %}
+{% if client %}
+<section class="store">
+    <div class="store-info">
+        <div class="store-info-image"></div>
+        <div class="store-info-text">
+            <p>
+                Добро пожаловать в магазин курсов! 🎓<br>
+                Здесь вас ждут полезные знания, практические навыки и вдохновляющее обучение от экспертов.
+            </p>
+        </div>
+    </div>
+
+    <div class="store-catalogue">
+
+        {% for course in courses %}
+        <div class="course_{{ course->getId() }}">
+
+            <div class="course-title">
+                <p>{{ course->getCourseName()}}</p>
+            </div>
+            <div class="course-description">
+                <p>{{ course->getDescription()}}</p>
+            </div>
+            <div class="subject">
+                <div class="subject-icon">
+                    {{ course->getSubjectImage()}}
+                </div>
+                <p>{{ course->getSubjectName() }}</p>
+            </div>
+
+            <div class="course-price">
+                <p>Бесценно</p>
+            </div>
+            <form method="post" action="/store">
+                <input type="hidden" name="course_id" value="{{ course->getId() }}">
+                <button type="submit" class="course-buy">Купить</button>
+            </form>
+            {% if store_message and store_message['course_id'] == course->getId() %}
+            <div class="store-message {% if store_message['text'] == 'Вы уже приобрели этот курс!' %}error{% else %}success{% endif %}">
+                {{ store_message['text'] }}
+            </div>
+            {% endif %}
+
+
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% else %}
+<div class="notautorized">
+    <p>Авторизируйтесь, чтобы продолжить</p>
+    <a href="/login">Войти</a>
+</div>
+{% endif %}
+{% endblock %}

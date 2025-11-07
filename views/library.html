@@ -1,0 +1,56 @@
+{% extends 'layout.html' %}
+
+{% block title %}Магазин курсов{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="/css/library.css">
+{% endblock %}
+
+{% block content %}
+{% if client %}
+<section class="library">
+    <div class="library-info">
+        <div class="library-info-image"></div>
+        <div class="library-info-text">
+            <p>
+                Ваши курсы 📚<br>
+                Здесь доступен список приобретенных вами курсов.
+            </p>
+        </div>
+    </div>
+    <div class="library-catalogue">
+        {% if count(courses)===0 %}
+        <p>Вы еще не добавили курсы</p>
+        <a href="/store">Перейти в магазин курсов</a>
+        {% else %}
+            {% for course in courses %}
+            <div class="course_{{ course->getId() }}">
+
+                <div class="course-title">
+                    <p>{{ course->getCourseName()}}</p>
+                </div>
+                <div class="course-description">
+                    <p>{{ course->getDescription()}}</p>
+                </div>
+                <div class="subject">
+                    <div class="subject-icon">
+                        {{ course->getSubjectImage()}}
+                    </div>
+                    <p>{{ course->getSubjectName() }}</p>
+                </div>
+                <a href="/library/{{ course->getId()}}">
+                    Перейти к курсу
+                </a>
+            </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+</section>
+{% else %}
+<div class="notautorized">
+    <p>Авторизируйтесь, чтобы продолжить</p>
+    <a href="/login">Войти</a>
+</div>
+{% endif %}
+
+{% endblock %}

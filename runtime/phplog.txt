@@ -1,0 +1,898 @@
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 81
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 90
+[16-Jun-2025 18:11:37 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 91
+[16-Jun-2025 18:12:16 UTC] PHP Warning:  Undefined array key "lesson_name" in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/LessonMapper.php on line 81
+[16-Jun-2025 18:12:16 UTC] PHP Warning:  Undefined array key "description" in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/LessonMapper.php on line 82
+[16-Jun-2025 18:12:16 UTC] PHP Fatal error:  Uncaught TypeError: app\models\Lesson::__construct(): Argument #2 ($lesson_name) must be of type string, null given, called in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/LessonMapper.php on line 79 and defined in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Lesson.php:12
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/LessonMapper.php(79): app\models\Lesson->__construct(NULL, NULL, NULL, '&#60;br /&#62;&...')
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php(66): app\mappers\LessonMapper->createObject(Array)
+#2 [internal function]: app\controllers\CreateLessonController->createLesson(Object(app\core\Request))
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(58): call_user_func(Array, Object(app\core\Request))
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(58): app\core\Application->run()
+#6 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Lesson.php on line 12
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Course::$name in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:31:12 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:33:32 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:35:36 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:38:37 UTC] PHP Fatal error:  Uncaught TypeError: app\models\Lesson::__construct(): Argument #4 ($course_id) must be of type int, string given, called in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/LessonMapper.php on line 79 and defined in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Lesson.php:12
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/LessonMapper.php(79): app\models\Lesson->__construct(NULL, '\xD0\x97\xD0\xB0\xD0\xB4\xD0\xB0\xD0\xBD\xD0\xB8\xD0\xB5 ...', '\xD0\xA1\xD0\xBE\xD0\xB4\xD0\xB5\xD1\x80\xD0\xB6\xD0\xB8\xD1...', '&#60;br /&#62;&...')
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php(66): app\mappers\LessonMapper->createObject(Array)
+#2 [internal function]: app\controllers\CreateLessonController->createLesson(Object(app\core\Request))
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(58): call_user_func(Array, Object(app\core\Request))
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(58): app\core\Application->run()
+#6 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Lesson.php on line 12
+[16-Jun-2025 18:41:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function getId() on null in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php:67
+Stack trace:
+#0 [internal function]: app\controllers\CreateLessonController->createLesson(Object(app\core\Request))
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(58): call_user_func(Array, Object(app\core\Request))
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(58): app\core\Application->run()
+#4 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php on line 67
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 18:45:52 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 18:54:00 UTC] PHP Fatal error:  Cannot redeclare app\models\Course::$subjectName in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Course.php on line 16
+[16-Jun-2025 18:54:03 UTC] PHP Fatal error:  Cannot redeclare app\models\Course::$subjectName in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Course.php on line 16
+[16-Jun-2025 18:59:20 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 18:59:27 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:00:02 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:46 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Course::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 84
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:12:49 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:43 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 94
+[16-Jun-2025 19:17:45 UTC] PHP Warning:  Undefined property: app\models\Question::$id in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createLesson.php on line 95
+[16-Jun-2025 19:23:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function getId() on null in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php:74
+Stack trace:
+#0 [internal function]: app\controllers\CreateLessonController->createLesson(Object(app\core\Request))
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(58): call_user_func(Array, Object(app\core\Request))
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(58): app\core\Application->run()
+#4 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php on line 74
+[16-Jun-2025 21:31:05 UTC] PHP Warning:  Cannot modify header information - headers already sent in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php on line 145
+[16-Jun-2025 21:33:41 UTC] PHP Warning:  Cannot modify header information - headers already sent in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php on line 146
+[16-Jun-2025 21:34:02 UTC] PHP Warning:  include(/Users/User/PhpstormProjects/PHP42_25_MVC/web/../web/apple-touch-icon-precomposed.png): Failed to open stream: No such file or directory in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php on line 76
+[16-Jun-2025 21:34:02 UTC] PHP Warning:  include(): Failed opening '/Users/User/PhpstormProjects/PHP42_25_MVC/web/../web/apple-touch-icon-precomposed.png' for inclusion (include_path='.:/opt/homebrew/Cellar/php/8.4.4/share/php/pear') in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php on line 76
+[16-Jun-2025 21:34:02 UTC] PHP Warning:  include(/Users/User/PhpstormProjects/PHP42_25_MVC/web/../web/apple-touch-icon.png): Failed to open stream: No such file or directory in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php on line 76
+[16-Jun-2025 21:34:02 UTC] PHP Warning:  include(): Failed opening '/Users/User/PhpstormProjects/PHP42_25_MVC/web/../web/apple-touch-icon.png' for inclusion (include_path='.:/opt/homebrew/Cellar/php/8.4.4/share/php/pear') in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php on line 76
+[16-Jun-2025 21:34:21 UTC] PHP Warning:  Cannot modify header information - headers already sent in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php on line 146
+[16-Jun-2025 21:43:55 UTC] PHP Warning:  Cannot modify header information - headers already sent in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php on line 146
+[16-Jun-2025 21:47:06 UTC] PHP Warning:  Cannot modify header information - headers already sent in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateLessonController.php on line 142
+[16-Jun-2025 22:05:03 UTC] PHP Warning:  include(/Users/User/PhpstormProjects/PHP42_25_MVC/web/../web/apple-touch-icon-precomposed.png): Failed to open stream: No such file or directory in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php on line 76
+[16-Jun-2025 22:05:03 UTC] PHP Warning:  include(): Failed opening '/Users/User/PhpstormProjects/PHP42_25_MVC/web/../web/apple-touch-icon-precomposed.png' for inclusion (include_path='.:/opt/homebrew/Cellar/php/8.4.4/share/php/pear') in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php on line 76
+[16-Jun-2025 22:05:03 UTC] PHP Warning:  include(/Users/User/PhpstormProjects/PHP42_25_MVC/web/../web/apple-touch-icon.png): Failed to open stream: No such file or directory in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php on line 76
+[16-Jun-2025 22:05:03 UTC] PHP Warning:  include(): Failed opening '/Users/User/PhpstormProjects/PHP42_25_MVC/web/../web/apple-touch-icon.png' for inclusion (include_path='.:/opt/homebrew/Cellar/php/8.4.4/share/php/pear') in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php on line 76
+[16-Jun-2025 22:11:58 UTC] PHP Warning:  Undefined variable $client in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/login.php on line 22
+[17-Jun-2025 20:13:13 UTC] PHP Fatal error:  Uncaught Error: Class "app\controllers\ClientMapper" not found in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php:17
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(58): app\controllers\CourseController->__construct()
+#1 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php on line 17
+[17-Jun-2025 20:15:53 UTC] PHP Warning:  Undefined variable $getCourseName in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 6
+[17-Jun-2025 20:15:53 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php:6
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('course.html', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php(46): app\core\Router->renderTemplate('course', Array)
+#3 [internal function]: app\controllers\CourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(63): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 6
+[17-Jun-2025 20:22:13 UTC] PHP Warning:  Undefined variable $getCourseName in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 6
+[17-Jun-2025 20:22:13 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php:6
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('course.html', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php(46): app\core\Router->renderTemplate('course', Array)
+#3 [internal function]: app\controllers\CourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(63): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 6
+[17-Jun-2025 20:22:51 UTC] PHP Warning:  Undefined variable $client in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 22
+[17-Jun-2025 20:22:51 UTC] PHP Warning:  Undefined variable $getId in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:22:51 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php:43
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('course.html', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php(46): app\core\Router->renderTemplate('course', Array)
+#3 [internal function]: app\controllers\CourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(63): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:23 UTC] PHP Warning:  Undefined variable $getId in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:23 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php:43
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('course.html', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php(46): app\core\Router->renderTemplate('course', Array)
+#3 [internal function]: app\controllers\CourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(63): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:30 UTC] PHP Warning:  Undefined variable $getId in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:30 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php:43
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('course.html', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php(46): app\core\Router->renderTemplate('course', Array)
+#3 [internal function]: app\controllers\CourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(63): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:37 UTC] PHP Warning:  Undefined variable $getId in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:37 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php:43
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('course.html', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php(46): app\core\Router->renderTemplate('course', Array)
+#3 [internal function]: app\controllers\CourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(63): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:40 UTC] PHP Warning:  Undefined variable $getId in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:40 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php:43
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('course.html', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php(46): app\core\Router->renderTemplate('course', Array)
+#3 [internal function]: app\controllers\CourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(63): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:47 UTC] PHP Warning:  Undefined variable $getId in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 20:23:47 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php:43
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('course.html', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php(46): app\core\Router->renderTemplate('course', Array)
+#3 [internal function]: app\controllers\CourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(63): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/course.php on line 43
+[17-Jun-2025 21:09:11 UTC] PHP Fatal error:  Uncaught Error: Class "app\controllers\LessonQuestionMapper" not found in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/LessonController.php:23
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(61): app\controllers\LessonController->__construct()
+#1 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/LessonController.php on line 23
+[17-Jun-2025 21:09:49 UTC] PHP Warning:  Undefined property: app\controllers\LessonController::$questionMapper in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/LessonController.php on line 55
+[17-Jun-2025 21:09:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function Select() on null in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/LessonController.php:55
+Stack trace:
+#0 [internal function]: app\controllers\LessonController->getView(Array)
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(64): app\core\Application->run()
+#4 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/LessonController.php on line 55
+[17-Jun-2025 21:10:57 UTC] PHP Warning:  Undefined array key "question_name" in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/QuestionMapper.php on line 101
+[17-Jun-2025 21:10:57 UTC] PHP Fatal error:  Uncaught TypeError: app\models\Question::__construct(): Argument #2 ($question_name) must be of type string, null given, called in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/QuestionMapper.php on line 99 and defined in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Question.php:13
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/QuestionMapper.php(99): app\models\Question->__construct(1, NULL, '\xD1\x81\xD0\xBA \xD1\x83\xD0\xB3\xD0\xBB \xD1\x83 ...', '\xD1\x83 \xD1\x82\xD1\x80\xD0\xB5\xD1\x83\xD0\xB3\xD0\xBE...', '3')
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Mapper.php(34): app\mappers\QuestionMapper->createObject(Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/LessonController.php(58): app\core\Mapper->Select(1)
+#3 [internal function]: app\controllers\LessonController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(64): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Question.php on line 13
+[17-Jun-2025 21:12:29 UTC] PHP Fatal error:  Uncaught ArgumentCountError: app\models\Question::__construct(): Argument #2 ($question_name) not passed in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Question.php:13
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/QuestionMapper.php(101): app\models\Question->__construct(1, NULL, '\xD1\x81\xD0\xBA \xD1\x83\xD0\xB3\xD0\xBB \xD1\x83 ...', '\xD1\x83 \xD1\x82\xD1\x80\xD0\xB5\xD1\x83\xD0\xB3\xD0\xBE...', '3')
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Mapper.php(34): app\mappers\QuestionMapper->createObject(Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/LessonController.php(58): app\core\Mapper->Select(1)
+#3 [internal function]: app\controllers\LessonController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(64): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Question.php on line 13
+[17-Jun-2025 21:14:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method app\models\Question::getQuestionName() in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createQuestion.php:81
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('createQuestion....', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateQuestionController.php(41): app\core\Router->renderTemplate('createQuestion', Array)
+#3 [internal function]: app\controllers\CreateQuestionController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(64): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createQuestion.php on line 81
+[17-Jun-2025 21:15:12 UTC] PHP Parse error:  syntax error, unexpected token "endif" in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createQuestion.php on line 83
+[18-Jun-2025 09:57:38 UTC] PHP Warning:  Undefined variable $client in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/successfulRegistered.php on line 22
+[18-Jun-2025 10:10:05 UTC] PHP Warning:  Undefined variable $message in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/registration.php on line 60
+[18-Jun-2025 10:31:08 UTC] PHP Warning:  Undefined array key "role" in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/ClientMapper.php on line 119
+[18-Jun-2025 10:31:08 UTC] PHP Fatal error:  Uncaught TypeError: app\models\Client::__construct(): Argument #6 ($role) must be of type string, null given, called in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/ClientMapper.php on line 113 and defined in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Client.php:22
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/ClientMapper.php(113): app\models\Client->__construct(NULL, 'srdfgh', 'asxdcfvg', 'zxc@zxc', '$2y$12$NoFtxfS8...', NULL)
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/RegistrationController.php(44): app\mappers\ClientMapper->createObject(Array)
+#2 [internal function]: app\controllers\RegistrationController->postView(Array)
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(64): app\core\Application->run()
+#6 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/models/Client.php on line 22
+[18-Jun-2025 10:48:24 UTC] PHP Fatal error:  Uncaught Error: Typed property app\controllers\CreateCourseController::$subjectMapper must not be accessed before initialization in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateCourseController.php:34
+Stack trace:
+#0 [internal function]: app\controllers\CreateCourseController->getView(Array)
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(67): app\core\Application->run()
+#4 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateCourseController.php on line 34
+[18-Jun-2025 10:49:37 UTC] PHP Warning:  Undefined array key "data" in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/SubjectMapper.php on line 80
+[18-Jun-2025 10:49:37 UTC] PHP Fatal error:  Uncaught Error: Typed property app\core\Model::$id must not be accessed before initialization in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Model.php:22
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createCourse.php(51): app\core\Model->getId()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require('/Users/User/Php...')
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('createCourse.ht...', Array)
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateCourseController.php(43): app\core\Router->renderTemplate('createCourse', Array)
+#4 [internal function]: app\controllers\CreateCourseController->getView(Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#7 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(67): app\core\Application->run()
+#8 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/core/Model.php on line 22
+[18-Jun-2025 11:36:09 UTC] PHP Warning:  Undefined variable $existing_courses in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createCourse.php on line 73
+[18-Jun-2025 11:42:12 UTC] PHP Warning:  Undefined variable $existing_courses in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createCourse.php on line 75
+[18-Jun-2025 16:37:12 UTC] PHP Warning:  Undefined variable $raw in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createCourse.php on line 81
+[18-Jun-2025 16:37:12 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: null | string in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createCourse.php:81
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Template.php(18): require()
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(110): app\core\Template::View('createCourse.ht...', Array)
+#2 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CreateCourseController.php(48): app\core\Router->renderTemplate('createCourse', Array)
+#3 [internal function]: app\controllers\CreateCourseController->getView(Array)
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(82): call_user_func(Array, Array)
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#6 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(67): app\core\Application->run()
+#7 {main}
+  thrown in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/createCourse.php on line 81
+[18-Jun-2025 20:29:57 UTC] PHP Warning:  Undefined variable $client in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/login.php on line 22
+[18-Jun-2025 20:29:57 UTC] PHP Warning:  Undefined variable $client in /Users/User/PhpstormProjects/PHP42_25_MVC/cache/login.php on line 34
+[18-Jun-2025 20:41:17 UTC] PHP Notice:  Object of class app\models\Course could not be converted to int in /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/CourseController.php on line 48

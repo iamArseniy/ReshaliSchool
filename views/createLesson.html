@@ -1,0 +1,87 @@
+{% extends layout.html %}
+
+{% block title %}Создание урока{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="/css/createLesson.css">
+{% endblock %}
+
+{% block content %}
+<div class="lesson-container">
+  <div class="lesson-content">
+    <h2>Создание урока</h2>
+
+    {% if message %}
+    <div class="message">{{ message }}</div>
+    {% endif %}
+
+    <form action="/createLesson" method="POST" class="lesson-form">
+      <div class="form-main-content">
+        <div class="form-left-column">
+          <div class="form-group">
+            <label for="lesson_name">Название урока:</label>
+            <input type="text" name="lesson_name" id="lesson_name" placeholder="Введите название урока" required>
+          </div>
+
+          <div class="form-group">
+            <label for="course_id">Выберите курс:</label>
+            <select id="course_id" name="course_id" required>
+              {% for course in courses %}
+              <option value="{{ course->getId() }}">{{ course->getCourseName() }} ({{ course->getSubjectName() }})</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Выберите вопросы для урока:</label>
+            <div class="question-list-container">
+              <div class="question-search">
+                <input type="text" id="questionSearch" placeholder="Поиск вопросов...">
+              </div>
+              <div class="question-list">
+                {% if questions %}
+                {% for question in questions %}
+                <div class="question-item">
+                  <input type="checkbox" id="q{{ question->getId() }}" name="question_ids[]" value="{{ question->getId() }}">
+                  <label for="q{{ question->getId() }}">
+                    <span class="question-text">{{ question->getQuestion() }}</span>
+                    <span class="question-answer">{{ question->getAnswer() }}</span>
+                  </label>
+                </div>
+                {% endfor %}
+                {% else %}
+                <p class="no-questions">Вопросы не найдены.</p>
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-right-column">
+          <div class="form-group">
+            <label for="description">Описание урока:</label>
+            <textarea id="description" name="description" placeholder="Поле для информации урока..." required></textarea>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Создать урок</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const searchInput = document.getElementById('questionSearch');
+    searchInput.addEventListener('input', function() {
+      const searchTerm = this.value.toLowerCase();
+      const questions = document.querySelectorAll('.question-item');
+
+      questions.forEach(question => {
+        const text = question.textContent.toLowerCase();
+        question.style.display = text.includes(searchTerm) ? 'block' : 'none';
+      });
+    });
+  });
+</script>
+{% endblock %}

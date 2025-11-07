@@ -1,0 +1,9 @@
+14-40-14	[error] cannot resolve route: PDOException: SQLSTATE[HY093]: Invalid parameter number: :client_id in /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/ClientCourseMapper.php:87
+Stack trace:
+#0 /Users/User/PhpstormProjects/PHP42_25_MVC/mappers/ClientCourseMapper.php(87): PDOStatement->execute(Array)
+#1 /Users/User/PhpstormProjects/PHP42_25_MVC/controllers/StoreController.php(53): app\mappers\ClientCourseMapper->findByClientId(7)
+#2 [internal function]: app\controllers\StoreController->purchase(Object(app\core\Request))
+#3 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Router.php(58): call_user_func(Array, Object(app\core\Request))
+#4 /Users/User/PhpstormProjects/PHP42_25_MVC/core/Application.php(34): app\core\Router->resolve()
+#5 /Users/User/PhpstormProjects/PHP42_25_MVC/web/index.php(52): app\core\Application->run()
+#6 {main}

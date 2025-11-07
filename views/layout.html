@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% yield title %}</title>
+    <link rel="stylesheet" href="/css/common.css">
+    <script src="/js/admin.js"></script>
+    {% yield style %}
+</head>
+<body>
+
+<header>
+    <h1>Решалы</h1>
+    <nav>
+        <a href="/home">Главная</a>
+        <a href="/store">Все курсы</a>
+        <a href="/library">Мои курсы</a>
+
+        {% if client and client->getRole() == 'admin' %}
+        <div class="admin-dropdown">
+            <button class="admin-button" onclick="toggleAdminMenu()">Админ</button>
+            <div id="adminMenu" class="admin-menu">
+                <a href="/createCourse">Создать курс</a>
+                <a href="/createLesson">Создать урок</a>
+                <a href="/createQuestion">Создать вопрос</a>
+            </div>
+        </div>
+        {% endif %}
+
+        <a href="/about">О нас</a>
+        {% if client %}
+        <a class="helloClient" href="/clientpage">Привет, {{ client->getFirstName() }}!</a>
+        <a href="/logout">Выйти</a>
+        {% else %}
+        <a href="/login">Войти</a>
+        <a href="/registration">Регистрация</a>
+        {% endif %}
+    </nav>
+</header>
+
+<main>
+    {% yield content %}
+</main>
+
+<footer>
+    <p>© 2025 Онлайн-школа "Решалы". Все права защищены.</p>
+    <p>Контакты: info@reshaly.ru | Тел. +7 (900) 123-45-67</p>
+</footer>
+
+</body>
+</html>

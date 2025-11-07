@@ -1,0 +1,31 @@
+{% extends 'layout.html' %}
+
+{% block title %}Вход{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="/css/login.css">
+{% endblock %}
+
+{% block content %}
+<section class="auth-container">
+  <h2>Вход в личный кабинет</h2>
+
+  {% if error %}
+  <div class="error-message">{{ error }}</div>
+  {% endif %}
+
+  <form method="post" action="/login">
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required placeholder="Введите ваш email">
+    </div>
+
+    <div class="form-group">
+      <label for="password">Пароль:</label>
+      <input type="password" id="password" name="password" required placeholder="Введите пароль">
+    </div>
+
+    <button type="submit" class="auth-button">Войти</button>
+  </form>
+</section>
+{% endblock %}

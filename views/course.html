@@ -1,0 +1,29 @@
+{% extends layout.html %}
+
+{% block title %}{{ course->getCourseName() }}{% endblock %}
+{% block style %}
+<link rel="stylesheet" href="/css/course.css">
+{% endblock %}
+
+{% block content %}
+<div class="course-container">
+  <h2>{{ course->getCourseName() }}</h2>
+  <p class="description">{{ course->getDescription() }}</p>
+
+  <h3>Уроки</h3>
+
+  {% if lessons %}
+  <ul class="lesson-list">
+    {% for lesson in lessons %}
+    <li>
+      <a href="/library/{{ course->getId() }}/{{ lesson->getId() }}" class="lesson-link">
+        {{ lesson->getLessonName() }}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="no-lessons">Пока нет уроков в этом курсе.</p>
+  {% endif %}
+</div>
+{% endblock %}

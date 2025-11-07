@@ -1,0 +1,29 @@
+{% extends layout.html %}
+
+{% block title %}{{ course->getCourseName() }} - {{ lesson->getLessonName() }}{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="/css/lesson.css">
+<script src="/js/lesson.js"></script>
+{% endblock %}
+
+{% block content %}
+<div class="lesson-container">
+  <h1>{{ lesson->getLessonName() }}</h1>
+  <div class="description">{{ lesson->getDescription() ?? 'Теоретический материал отсутствует'}}</div>
+
+  <ul class="question-list">
+    {% for question in questions %}
+    <li data-correct="{{ question->getAnswer() }}" data-solution="{{ question->getSolution() }}">
+      <h4>{{ question->getQuestion() }}</h4>
+      <label>
+        Ответ: <input type="text" class="answer-input" placeholder="Введите ваш ответ...">
+      </label>
+      <button class="check-btn">Проверить</button>
+      <div class="feedback"></div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+{% endblock %}
